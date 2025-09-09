@@ -1,0 +1,14 @@
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\bin\Debug\net9.0\TarefasDoDia.exe
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\bin\Debug\net9.0\TarefasDoDia.deps.json
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\bin\Debug\net9.0\TarefasDoDia.runtimeconfig.json
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\bin\Debug\net9.0\TarefasDoDia.dll
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\bin\Debug\net9.0\TarefasDoDia.pdb
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\TarefasDoDia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\TarefasDoDia.AssemblyInfoInputs.cache
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\TarefasDoDia.AssemblyInfo.cs
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\TarefasDoDia.csproj.CoreCompileInputs.cache
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\TarefasDoDia.dll
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\refint\TarefasDoDia.dll
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\TarefasDoDia.pdb
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\TarefasDoDia.genruntimeconfig.cache
+C:\Users\robso\Desktop\Teste GFT\TarefasDoDia\obj\Debug\net9.0\ref\TarefasDoDia.dll
